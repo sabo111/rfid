@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratory Borrowing Logs</title>
+  <link rel="stylesheet" href="INDEX.CSS">
+</head>
+<body>
+  <h1>Laboratory Borrowing RFID Logs</h1>
+
+  <table id="logs-table">
+    <thead>
+      <tr>
+        <th>User Name</th>
+        <th>RFID UID</th>
+        <th>Status</th>
+        <th>Timestamp</th>
+      </tr>
+    </thead>
+    <tbody id="logs-body">
+      <!-- Real-time data will appear here -->
+    </tbody>
+  </table>
+
+  <button class="refresh" onclick="fetchLogs()"> Refresh</button>
+
+<!-- ✅ Load Supabase library first -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- ✅ Then your own JS file -->
+<script src="index.js"></script>
+
+</body>
+</html>
